@@ -16,3 +16,7 @@ QAs deserves it too.
 High Level plan :
 ![image](https://user-images.githubusercontent.com/784788/46706891-03798b00-cc05-11e8-9948-2a669a995166.png)
 
+### Team : 
+@Ronak : https://github.com/rronakk
+***
+@Sean : https://github.com/seakim
